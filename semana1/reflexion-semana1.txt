@@ -1,0 +1,8 @@
+El uso responsable de la información en internet busca compartir datos de manera sensata con otras personas, 
+generalmente evitando la desinformación de diferentes formas,
+por ejemplo, verificando la información antes de publicarla o evitando el esparcimiento de noticias falsas, de manera similar a como sucede con la participación ciudadana,
+en la cual se puede utilizar herramientas como el internet para opinar, ayudar, informar o informarse de manera responsable para beneficiar a una comunidad.
+En cuanto a la organización de trabajo técnico en GIT, esta herramienta es utilizada comúnmente por desarrolladores para trabajar en compañía, 
+utilizando su sistema de control de versiones para llevar el control de los avances de el trabajo en equipo.
+En conclusión, la principal relación se encuentra en que estos tres tratan de trabajar con otras personas de forma responsable, 
+cada una a través de diferente manera, pero buscando este objetivo en común.
